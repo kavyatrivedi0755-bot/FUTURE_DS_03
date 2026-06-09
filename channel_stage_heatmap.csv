@@ -1,0 +1,26 @@
+Channel,Funnel_Stage,Stage_Order,Users,Awareness_Total,Pct_of_Awareness
+Email,Awareness,1,24978,24978,100.0
+Email,Consideration,3,9614,24978,38.5
+Email,Conversion,5,4538,24978,18.2
+Email,Intent,4,6246,24978,25.0
+Email,Interest,2,13456,24978,53.9
+Organic Search,Awareness,1,50948,50948,100.0
+Organic Search,Consideration,3,18464,50948,36.2
+Organic Search,Conversion,5,7192,50948,14.1
+Organic Search,Intent,4,11253,50948,22.1
+Organic Search,Interest,2,27239,50948,53.5
+Paid Ads,Awareness,1,44391,44391,100.0
+Paid Ads,Consideration,3,18978,44391,42.8
+Paid Ads,Conversion,5,9632,44391,21.7
+Paid Ads,Intent,4,13314,44391,30.0
+Paid Ads,Interest,2,26781,44391,60.3
+Referral,Awareness,1,18379,18379,100.0
+Referral,Consideration,3,9214,18379,50.1
+Referral,Conversion,5,5157,18379,28.1
+Referral,Intent,4,6987,18379,38.0
+Referral,Interest,2,12035,18379,65.5
+Social Media,Awareness,1,63349,63349,100.0
+Social Media,Consideration,3,19132,63349,30.2
+Social Media,Conversion,5,6344,63349,10.0
+Social Media,Intent,4,11437,63349,18.1
+Social Media,Interest,2,30804,63349,48.6
